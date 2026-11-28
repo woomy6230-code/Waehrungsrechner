@@ -8,6 +8,7 @@ Das Programm ermöglicht die Umrechnung eines Geldbetrags von Euro (EUR) in US-D
 
 - Eingabe eines Geldbetrags in Euro
 - Umrechnung in US-Dollar
+- Umrechnung in YEN
 - Ausgabe des umgerechneten Betrags in der Konsole
 
 ## 🛠️ Verwendete Technologien
